@@ -11,3 +11,4 @@ My bioinformatics_resources wiki is an organized collection of resources I have 
 
 # Data Science
 ## Comprehensive guides
+https://www.kaggle.com/kanncaa1/data-sciencetutorial-for-beginners
